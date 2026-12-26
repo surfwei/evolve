@@ -1,0 +1,36 @@
+{
+  "name": "evolve-tui",
+  "version": "0.1.0",
+  "description": "Evolve 风格的终端文明进化放置游戏，结合间隔重复背单词",
+  "bin": {
+    "evolve-tui": "bin/evolve-tui.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-ffi bin/evolve-tui.js",
+    "test": "NODE_OPTIONS=--experimental-ffi vp test",
+    "check": "vp check",
+    "lint": "vp lint",
+    "fmt": "vp fmt",
+    "build:icons": "node scripts/build-icons.mjs",
+    "build:words": "node scripts/build-wordbanks.mjs"
+  },
+  "dependencies": {
+    "@opentui/core": "0.9.19",
+    "@opentui/react": "0.9.19",
+    "@withicons/core": "0.7.3",
+    "ahooks": "^3.11.0",
+    "dayjs": "^1.11.23",
+    "react": "^19.3.1",
+    "string-width": "^9.0.0",
+    "xe-utils": "^4.4.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "vite-plus": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=26.4.0"
+  },
+  "packageManager": "pnpm@12.5.1"
+}
